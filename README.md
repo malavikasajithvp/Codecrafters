@@ -1,58 +1,76 @@
-🛒 Smart Grocery Flow
+ 🛒 Smart Grocery Flow
 
-**Smart Grocery Flow** is a responsive, single-page web application that helps users manage their grocery shopping smarter by combining a grocery list, budget tracking, healthy insights, and smart reminders — all in a clean, modern UI with light/dark mode support.
+**Smart Grocery Flow** is a modern, single-page grocery shopping assistant built with **HTML, CSS, and Vanilla JavaScript**.
+It helps users plan grocery shopping efficiently by managing items, tracking budget, applying discounts, monitoring calories, and receiving smart reminders — all with a sleek UI and dark/light mode support.
+
+---
 
 ✨ Features
-🛒 Grocery List Management
 
-* Add grocery items with categories (Produce, Dairy, Staples, Snacks, Household)
-* Automatically assigns an estimated price to each item
-* Displays items in a clean, organized list 💰 Budget Tracker
+ 🛒 Grocery List Management
 
-* Fixed budget of **$60**
-* Real-time spending calculation
-* Dynamic progress bar
-* Budget status indicator:
+* Add grocery items dynamically
+* Randomized price and calorie simulation
+* Remove items instantly
+* Category selection support
 
-  * ✅ Within Budget
-  * ⚠️ Over Budget
+💰 Advanced Budget Tracker
 
-🥗 Healthy Balance Section
+* Editable budget input
+* Live subtotal calculation
+* Visual progress bar
+* Budget exceeded alert (UI + popup)
+* Comparison with last shopping amount
+* Displays savings in real time
 
-* Nutrition score visualization
-* Healthy food swap suggestions
-* Motivation badge (e.g., *Zero Waste Hero*)
+🏷️ Coupon & Discount System
 
-⏰ Smart Reminders
+* Apply percentage-based coupons
+* Auto-calculates discount amount
+* Shows final payable total
+* Updates savings instantly
 
-* Predefined reminders for frequently purchased or expiring items
-* Designed to simulate a “smart grocery assistant”
+ 🥗 Health & Nutrition Tracking
+
+* Tracks total calorie intake
+* Displays nutrition progress
+* Suggests healthy food swaps
+
+ ⏰ Smart Reminders
+
+* Weekly purchase reminders
+* Low-stock warnings
+* Budget-check alerts before checkout
 
  🌙 Dark / Light Mode
 
-* Toggle between light and dark themes
-* Uses CSS variables for seamless theme switching
-
- 🧑‍💻 Technologies Used
-
-* **HTML5** – Semantic structure
-* **CSS3** – Modern UI, gradients, glassmorphism, responsive grid
-* **Vanilla JavaScript** – App logic, DOM manipulation, interactivity
-* **Unsplash** – Background hero image
+* One-click theme toggle
+* Uses CSS variables for smooth theme switching
 
 ---
+
+🧑‍💻 Technologies Used
+
+* **HTML5** – Semantic structure
+* **CSS3** – Responsive grid, gradients, modern UI
+* **JavaScript (Vanilla)** – Logic, DOM manipulation, alerts
+* **Unsplash** – Hero background image
+
+---
+
  📁 Project Structure
 
 ```
 smart-grocery-flow/
 │
-├── index.html      # Main application file
-└── README.md       # Project documentation
+├── index.html      # Complete application (HTML, CSS & JS)
+└── README.md       # Documentation
 ```
 
-> This project is intentionally kept lightweight with no external frameworks or dependencies.
+> No external libraries or frameworks are used.
 
-## ⚙️ How to Run the Project
+---
+⚙️ How to Run the Project
 
 1. Clone the repository:
 
@@ -60,58 +78,55 @@ smart-grocery-flow/
    git clone https://github.com/your-username/smart-grocery-flow.git
    ```
 
-2. Navigate to the project folder:
+2. Open the folder:
 
    ```bash
    cd smart-grocery-flow
    ```
 
-3. Open `index.html` in your browser
-   *(No server or installation required)*
+3. Open `index.html` in any modern browser
+   ✅ No server or installation required
 
----
- 🧠 How It Works
 
-* Grocery items are added via input and category selection
-* Each item is assigned a random price (₹2–₹9 simulation)
-* JavaScript updates:
+🧠 How the Application Works
 
-  * Total spend
-  * Budget progress bar
-  * Budget status message
-* Theme toggle switches CSS variables using a `.dark` class
+* Each added item is assigned:
 
----
- 🎯 Use Cases
+  * A random price ($2–$11)
+  * A random calorie value (50–200 kcal)
+* Budget progress updates automatically
+* Coupon reduces subtotal by percentage
+* Alerts trigger if spending exceeds budget
+* Theme toggle switches CSS variables dynamically
+
+
+
+ 🎯 Ideal Use Cases
 
 * Personal grocery planning
-* UI/UX portfolio project
 * College mini-project
-* Beginner-friendly JavaScript practice
-* Smart living / productivity demo
+* JavaScript DOM practice
+* UI/UX portfolio demo
+* Smart living concept prototype
 
----
 
- 🚀 Future Improvements
+ 🚀 Possible Enhancements
 
-* Persistent storage using `localStorage`
-* Editable budget amount
-* Remove/edit grocery items
-* Real nutrition scoring
-* Mobile app version
+* LocalStorage support (persistent data)
+* User-defined calorie goals
+* Editable categories
 * Backend integration
+* Real product pricing API
+* Mobile-first PWA version
 
----
- 📄 License
 
-This project is licensed under the **MIT License** — free to use, modify, and distribute.
+📄 License
 
----
+This project is licensed under the **MIT License**.
+You are free to use, modify, and distribute it.
 
-## 👤 Author
+
+👤 Author
 
 **Your Name**
-GitHub: [https://github.com/your-username](https://github.com/your-username)
-
-Just tell me 👍
-
+MALAVIKA SAJITH,SREELAKSHMI TM
